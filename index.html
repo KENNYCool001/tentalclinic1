@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./tailwinds.js"></script>
+    <title>Dental Clinic Appointment System</title>
+</head>
+<body class="bg-blue-200">
+    <h1 class="text-center py-5 text-3xl text-red-700">Dental Clinic Appointment System</h1>
+    <div class="text-center py-5">
+        <h2 class="text-center text-2xl text-green-900">Appointment Bookings</h2>
+        <p class="text-lg ">We are the Best</p>
+
+        <div id="appointment-list" class="mt-5">
+          <!-- name, age (indicate if minor), phone, and email -->
+
+          <form action="" class="m-auto w-[50%] text-left bg-white py-5 px-10 rounded-md shadow-md ">
+
+            <div class="mb-3 my-3 text-center">
+                <label for="fullname" class="block  pb-3 text-lg">Full Name:</label>
+            <input type="text" name="fullname" id="inputFullname" class="border border-gray-400 rounded-md mx-2 p-1 w-full outline-red-500" >
+            <span class="text-red-700 text-lg"></span>
+
+            </div>
+
+              <div class="mb-3 my-3 text-center">
+                <label for="phone" class="block pb-3 text-lg">Phone Number:</label>
+            <input type="tel" name="" id="inputPhoneNumber" class="border border-gray-400 rounded-md mx-2 p-1 w-full outline-red-500  outline-red-500" >
+            <span class="text-red-700 text-lg"></span>
+
+            </div>
+
+             <div class="mb-3 my-3 text-center">
+                <label for="email" class="block pb-3 text-lg">Email:</label>
+            <input type="email" name="" id="inputEmail" class="border border-gray-400 rounded-md mx-2 p-1 w-full outline-red-500" >
+            <span class="text-red-700 text-lg"></span>
+
+            </div>
+
+            <div class="mb-3 my-3 text-center">
+                <label for="age" class="block pb-3 text-lg">Age:</label>
+            <input type="number" placeholder="please enter your age"  name="age" id="inputAge" class="border border-gray-400 rounded-md mx-2 p-1 w-full outline-red-500 text-center" >
+            <span class="text-red-700 text-lg"></span>
+            </div>
+            
+            <div class="mb-3 my-3 text-center">
+                <label for="appointmentType">Appointment Type:</label>
+            <select id="appointmentType" class="border border-gray-400 rounded-md mx-2 p-1 w-full text-center outline-red-500">
+                <option value="">Select</option>
+                <option value="Checkup">Checkup</option>
+                <option value="Cleaning">Cleaning</option>
+                <option value="Filling">Filling</option>
+                <option value="Extraction">Extraction</option>
+            </select>
+            <span class="text-red-700 text-lg"></span>
+            </div>
+            
+            <div class="mb-3 my-3 text-center">
+               <label for="followUp">Is this a follow-up?</label>
+            <select id="followUp" class="border border-gray-400 rounded-md mx-2 p-1 w-full text-center outline-red-500">
+                <option value="">Select</option>
+                <option value="New">New</option>
+                <option value="Follow-up">Follow-up</option>
+            </select>
+
+            <span class="text-red-700 text-lg"></span>
+            </div>
+
+            <div class="mb-3 my-3 text-center">
+               
+            <label for="dentist">Preferred Dentist:</label>
+            <select id="dentist" class="border border-gray-400 rounded-md mx-2 p-1 w-full text-center outline-red-500">
+                <option value="">Select</option>
+                <option value="Dr. Smith">Dr. Maruf</option>
+                <option value="Dr. Johnson">Dr. Kahinde</option>
+                <option value="Dr. Williams">Dr. Quadr</option>
+            </select>
+
+            <span class="text-red-700 text-lg"></span>
+            </div>
+            
+            <div class="mb-3 my-3 text-center">
+                <label for="date" class="block pb-3 text-lg">Appointment Date:</label>
+            <input type="date" name="date" id="inputDate" class="border border-gray-400 rounded-md mx-2 p-1 w-full outline-red-500" >
+            <span class="text-red-700 text-lg"></span>
+            </div>
+
+            <div>
+                <label for="time" class="text-center block text-lg pb-3">Time:</label>
+                <select name="time" id="inputTime" class="border border-gray-400 rounded-md mx-2 p-1 w-full text-center outline-red-500">
+                  <option value="" class="text-lg">-- Select Time --</option>
+                  <option value="9:00 AM">9:00 AM</option>
+                  <option value="10:00 AM">10:00 AM</option>
+                  <option value="11:00 AM">11:00 AM</option>
+                  <option value="1:00 PM">1:00 PM</option>
+                  <option value="2:00 PM">2:00 PM</option>
+                  
+                </select>
+                <span class="text-red-700 text-lg"></span>
+                
+            </div>
+
+            <div class="text-center mt-5">
+                <button type="submit" id="bookBtn" class="bg-green-500 text-white px-5 py-2 rounded-md hover:bg-blue-700">Book Appointment</button>        
+            </div>
+
+
+          </form>
+
+
+        </div>
+           <div id="summary"></div>
+    </div>
+</body>
+<script src="./script.js"></script>
+</html>
